@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ejercicio 4 </title>
+  <style>
+  .tabla{
+  font-family: 'Courier New', Courier, monospace;
+  display: grid;
+  gap: 2px;
+  grid-template-columns: 100px repeat(4 ,1fr);
+  grid-template-areas: 
+  'principal principal principal principal principal '
+  'secundario c1 c1 c2 c2'
+  'secundario c3 c3 c4 c4';
+  justify-items: stretch;
+  width: 500px;
+  margin: 0 auto;
+  }
+  .tabla div{
+  background-color: bisque;
+  color: black;
+  padding: 18px;
+  border: solid  1px black;
+  text-align: center;
+  }
+  .principal{
+    grid-area: principal;
+  }
+  .secundario{
+    grid-area: secundario;
+  }
+  .c1{
+  grid-area: c1;
+  }
+  .c2{
+  grid-area: c2;
+  }
+  .c3{
+  grid-area: c3;
+  }
+  .c4{
+  grid-area: c4;
+  }
+  </style>
+</head>
+<body>
+  <div class="tabla">
+  <div class="principal">con grid area</div>
+  <div class="secundario">celda 2</div>
+  <div class="c1">celda 3</div>
+  <div class="c2">celda 4</div>
+  <div class="c3">celda 5</div>
+  <div class="c4">celda 6</div>
+  </div>
+</body>
+</html>

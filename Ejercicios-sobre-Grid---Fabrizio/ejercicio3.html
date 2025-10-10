@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 3</title>
+  <style>
+   .cajas{
+    display: grid;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    gap: 2px;
+    grid-template-columns: repeat(3, 125px);
+    width: 400px;
+    
+  }
+  .cajas section{
+    background-color: #b4e69e;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    
+  }
+  .principal{
+    grid-column: 1/4;
+  }
+  .nahuel{
+    grid-row: 2/4;
+  }
+
+
+  </style>
+</head>
+<body>
+  <div class="cajas">
+  <section class="principal">box 1</section>
+  <section class="nahuel">box 2</section>
+  <section class="box">box 3</section>
+  <section class="box">box 4</section>
+  <section class="box">box 5</section>
+  <section class="box">box 6</section>
+  </div>
+</body>
+</html>

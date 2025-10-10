@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ejercicio 5</title>
+  <style>
+    .tabla{
+    display: grid;
+    font-family: 'Courier New', Courier, monospace;
+    width: 400px;
+    gap: 2px;
+    justify-items: stretch;
+    grid-template-columns: repeat(4 ,1fr);
+    margin: 0 auto;
+    }
+    .tabla div{
+    background-color: bisque;
+    color: black;
+    padding: 18px;
+    border: 2px solid;
+    text-align: center;
+    }
+    .principal{
+      grid-column: 1 / span 3;
+      grid-row: 1;
+    }
+    .secundario{
+      justify-content: center;
+      align-items: center;
+      grid-column: 4;
+      grid-row: 1 / span 2;
+
+    }
+  </style>
+</head>
+<body>
+  <div class="tabla">
+    <div class="principal">celda 1</div>
+    <div class="secundario">celda 2</div>
+    <div>celda 3</div>
+    <div>celda 4</div>
+    <div>celda 5</div>
+  </div>
+</body>
+</html>
