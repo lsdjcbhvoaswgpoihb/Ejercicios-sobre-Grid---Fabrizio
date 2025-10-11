@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Anidado</title>
+    <style>
+        body {
+            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            grid-template-rows: auto auto auto;
+            gap: 2px;
+            width: 800px;
+            background-color: #6b7c87;
+        }
+
+        .item {
+            background-color: #6b7c87;
+            color: white;
+            font-size: 1.2em;
+            text-align: center;
+            padding: 30px;
+            border: 1px solid white;
+        }
+
+        /* Posiciones de las celdas */
+        .item:nth-child(1) {
+            grid-column: 1 / 2;
+        }
+
+        .item:nth-child(2) {
+            grid-column: 2 / 3;
+        }
+
+        .item:nth-child(3) {
+            grid-column: 1 / 2;
+            grid-row: 2 / 3;
+        }
+
+        .item:nth-child(4) {
+            grid-column: 2 / 3;
+            grid-row: 2 / 3;
+        }
+
+        .item:nth-child(5) {
+            grid-column: 1 / 2;
+            grid-row: 3 / 4;
+        }
+
+        /* Grid anidado */
+        .nested-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background-color: #dcd9f4;
+            color: black;
+            padding: 10px;
+            gap: 2px;
+        }
+
+        .nested-item {
+            background-color: #dcd9f4;
+            border: 1px solid white;
+            text-align: center;
+            padding: 15px;
+            font-size: 1.1em;
+        }
+
+        /* Encabezado del grid anidado */
+        .nested-item:first-child {
+            grid-column: 1 / 3;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="item">celda 1</div>
+        <div class="item">celda 2</div>
+        <div class="item">celda 3</div>
+        <div class="item">
+            <div class="nested-grid">
+                <div class="nested-item">Grid Anidado</div>
+                <div class="nested-item">Lista 2</div>
+                <div class="nested-item">Lista 3</div>
+                <div class="nested-item">Lista 4</div>
+                <div class="nested-item">Lista 5</div>
+            </div>
+        </div>
+        <div class="item">celda 5</div>
+    </div>
+</body>
+</html>
